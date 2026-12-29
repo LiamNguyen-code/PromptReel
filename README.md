@@ -14,6 +14,24 @@ Prompt được dựng lại từ nội dung hình ảnh và âm thanh của vid
 
 Cài thủ công: `pip install -r requirements.txt`, rồi `copy .env.example .env` và điền key.
 
+## Giao diện
+
+**Phân tích video**: upload file hoặc dán link, nhận prompt chi tiết.
+
+![Phân tích video](screenshots/1_phan-tich-video.png)
+
+**Tách đoạn**: chia lời thoại dài thành nhiều prompt vừa một clip 8 giây.
+
+![Tách đoạn](screenshots/4_tach-doan.png)
+
+**Thư viện prompt**: nhập prompt từ Google Flow và tạo biến thể.
+
+![Thư viện prompt](screenshots/2_thu-vien-prompt.png)
+
+**Tạo hàng loạt**: từ vài video mẫu, viết nhiều prompt cùng phong cách.
+
+![Tạo hàng loạt](screenshots/3_tao-hang-loat.png)
+
 ## Các tab
 
 | Tab | Việc | Tốn API |

@@ -9,7 +9,7 @@ history.db
 *.db
 *.sqlite
 *.sqlite3
-screenshots/
+screenshots/*_full.png
 downloads/
 outputs/
 *.mp4
