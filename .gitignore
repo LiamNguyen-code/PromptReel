@@ -1,0 +1,36 @@
+# Secrets / cấu hình cá nhân
+.env
+.env.*
+!.env.example
+
+# Dữ liệu cá nhân, lịch sử, media
+media_google_flow/
+history.db
+*.db
+*.sqlite
+*.sqlite3
+screenshots/
+downloads/
+outputs/
+*.mp4
+*.mov
+*.webm
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Gradio / IDE / OS
+.gradio/
+flagged/
+.vscode/
+.idea/
+.claude/
+Thumbs.db
+.DS_Store
+desktop.ini

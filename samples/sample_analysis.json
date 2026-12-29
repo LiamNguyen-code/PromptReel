@@ -1,0 +1,21 @@
+{
+  "subject": "Một cô gái trẻ tóc dài màu nâu, mặc áo khoác len màu kem",
+  "action": "đi chậm trên con phố ướt mưa, quay đầu nhìn về phía máy quay rồi mỉm cười",
+  "setting": "Phố cổ châu Á về đêm, biển hiệu neon phản chiếu trên mặt đường ướt",
+  "lighting": "Ánh neon hồng và xanh ngọc, ánh sáng viền từ phía sau, tông màu lạnh tương phản cao",
+  "style": "Điện ảnh, chân thực, độ sâu trường ảnh nông",
+  "camera": "Ống kính 50mm ngang tầm mắt, dolly lùi chậm phía trước chủ thể",
+  "mood": "Lãng mạn, hoài niệm",
+  "pacing": "Chậm, chuyển động mượt",
+  "audio": "Tiếng mưa rơi nhẹ, nhạc lo-fi",
+  "negative_prompt": "mặt biến dạng, tay thừa ngón, chữ trên biển hiệu bị méo, rung hình",
+  "scenes": [
+    {"start": 0.0, "end": 4.2, "description": "Cô gái đi về phía máy quay trên phố ướt", "camera": "dolly lùi chậm"},
+    {"start": 4.2, "end": 8.0, "description": "Cận mặt cô gái quay đầu và mỉm cười", "camera": "cận cảnh, máy tĩnh"}
+  ],
+  "social": {
+    "caption": "Một tối mưa ở phố cổ, có ai muốn đi dạo cùng không?",
+    "hashtags": ["#phodem", "#mua", "#aivideo", "#cinematic"],
+    "hook_ideas": ["Mở bằng cận cảnh giọt mưa rơi trên biển neon", "Bắt đầu ngay khoảnh khắc cô gái quay đầu"]
+  }
+}

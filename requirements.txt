@@ -1,0 +1,5 @@
+google-genai>=3.0
+gradio>=6.0
+scenedetect[opencv]>=0.7
+python-dotenv>=1.0
+yt-dlp[curl-cffi]>=2026.11

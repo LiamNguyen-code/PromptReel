@@ -1,0 +1,57 @@
+{
+  "_note": "Preset nền tảng và model đích. Tỉ lệ/độ dài là mức phổ biến, CHƯA KIỂM CHỨNG - hãy xem trang hỗ trợ chính thức trước khi chốt.",
+  "platforms": {
+    "none": {
+      "label": "Không chọn (giữ như video gốc)",
+      "aspect_ratio": null,
+      "lines": []
+    },
+    "tiktok": {
+      "label": "TikTok",
+      "aspect_ratio": "9:16",
+      "lines": [
+        "Video dọc 9:16, chủ thể đặt ở giữa khung hình, chừa khoảng trống phía trên và dưới cho chữ và các nút của ứng dụng.",
+        "Hook trong 1-3 giây đầu: mở bằng một hình ảnh hoặc chuyển động gây chú ý ngay lập tức.",
+        "Nhịp nhanh, cắt cảnh gọn, phù hợp video ngắn.",
+        "Gợi ý chữ trên màn hình ngắn gọn, âm thanh bắt tai, theo xu hướng."
+      ]
+    },
+    "facebook_reels": {
+      "label": "Facebook Reels",
+      "aspect_ratio": "9:16",
+      "lines": [
+        "Video dọc 9:16, chủ thể đặt ở giữa khung hình, chừa khoảng trống phía trên và dưới cho chữ và các nút của ứng dụng.",
+        "Hook trong 1-3 giây đầu: mở bằng một hình ảnh hoặc chuyển động gây chú ý ngay lập tức.",
+        "Nhịp nhanh, cắt cảnh gọn, phù hợp video ngắn.",
+        "Có phụ đề chữ rõ ràng trên màn hình vì nhiều người xem khi tắt tiếng."
+      ]
+    },
+    "facebook_feed": {
+      "label": "Facebook (bài đăng thường)",
+      "aspect_ratio": "4:5",
+      "lines": [
+        "Khung hình dọc 4:5 (hoặc vuông 1:1), bố cục gọn, dễ xem trên bảng tin.",
+        "Mở đầu thể hiện rõ nội dung chính ngay từ khung hình đầu tiên.",
+        "Có phụ đề chữ rõ ràng vì nhiều người xem khi tắt tiếng."
+      ]
+    }
+  },
+  "targets": {
+    "veo": {
+      "label": "Veo (câu văn điện ảnh)"
+    },
+    "grok": {
+      "label": "Grok (đoạn ngắn, rõ hành động)"
+    },
+    "claude": {
+      "label": "Claude (prompt có cấu trúc để chỉnh sửa)"
+    }
+  },
+  "post": {
+    "_note": "Khung bài đăng gợi ý. disclaimer chỉ thêm khi nội dung mang tính dự đoán/chiêm nghiệm, không kiểm chứng được. credit đứng trước hashtag; để trống nếu không muốn.",
+    "disclaimer": "(Nội dung chỉ mang tính chất tham khảo)",
+    "credit": "Cre ai",
+    "hashtags_min": 2,
+    "hashtags_max": 4
+  }
+}
